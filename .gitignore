@@ -1,0 +1,14 @@
+# Environment secrets & local credentials
+.env
+.env.local
+
+# Logs & private storage
+storage/logs/*.log
+storage/uploads/private/*
+!storage/uploads/private/.gitkeep
+
+# Temporary & scratch files
+scratch/
+node_modules/
+.DS_Store
+Thumbs.db
